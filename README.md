@@ -1,4 +1,4 @@
-# Mobile Device Management (MDM) System — Moveinsync
+# Mobile Device Management (MDM) System
 ### Java Console Application | System Design Assignment
 
 ---
